@@ -7,7 +7,6 @@
   ![1696954036325](https://github.com/zhuzichu520/PySide6-FluentUI-QML/assets/56627161/ad904b55-e634-4ff6-b62d-afed9cddb249)
 
 ## ⚡ Visitor count
-![](https://profile-counter.glitch.me/zhuzichu520-Qml_code_completioncount.svg)  
-  
+![](https://profile-counter.glitch.me/zhuzichu520-PySide6-FluentUI-QML-1/count.svg)
 
 
