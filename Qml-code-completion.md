@@ -4,7 +4,10 @@
   ![1696953717045](https://github.com/zhuzichu520/PySide6-FluentUI-QML/assets/56627161/045cadd9-2ac1-4b00-b1a3-e79bf1ded923)  
   ![1696953954241](https://github.com/zhuzichu520/PySide6-FluentUI-QML/assets/56627161/ca7ff7c3-7777-46ac-98d5-556f63a37188)  
 * 3.最后重置一下代码模型，或者重新打开QtCreator，重置代码模型如下图：  
-  ![1696954036325](https://github.com/zhuzichu520/PySide6-FluentUI-QML/assets/56627161/ad904b55-e634-4ff6-b62d-afed9cddb249)  
+  ![1696954036325](https://github.com/zhuzichu520/PySide6-FluentUI-QML/assets/56627161/ad904b55-e634-4ff6-b62d-afed9cddb249)
+
+## ⚡ Visitor count
+![](https://profile-counter.glitch.me/zhuzichu520-Qml_code_completioncount.svg)  
   
 
 
